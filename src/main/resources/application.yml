@@ -1,0 +1,5 @@
+spring:
+  mongodb:
+    uri: mongodb+srv://admin:admin123@tiendavirtual.sg1fyu2.mongodb.net/tiendavirtual?retryWrites=true&w=majority
+server:
+  port: 8084
